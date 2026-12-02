@@ -14,10 +14,10 @@ Third-Year Computer Engineering Student | Full Stack Developer | AI Enthusiast
 
 # 💫 About Me
 
-🎓 Second-Year **Computer Engineering Student**
-💻 **Full-Stack Developer** specializing in **React & Python**
-🤖 Building **AI-integrated applications** and intelligent systems
-⚡ Passionate about **Cybersecurity, Scalable Web Apps, and System Design**
+🎓 Third Year **Computer Engineering Student**
+💻 **Full-Stack Developer** 
+🤖 Building **AI-integrated applications** and intelligent systems.
+⚡ Passionate about **Scalable Web Apps, and System Design**
 
 I enjoy creating **modern web applications, AI tools, and responsive interfaces** while constantly learning new technologies and solving real-world problems.
 
